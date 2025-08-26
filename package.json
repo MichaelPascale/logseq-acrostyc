@@ -1,0 +1,20 @@
+{
+  "name": "acrostyc",
+  "version": "0.0.1",
+  "description": "Automatic Cross-References Styler and Compiler: Detect acronyms, abbreviations, citations, and more across your Logseq graph.",
+  "main": "index.html",
+  "logseq": {
+    "id": "_34nsw3mkj"
+  },
+  "keywords": [
+    "logseq",
+    "plugin",
+    "acroynm",
+    "citation",
+    "csl",
+    "link",
+    "reference"
+  ],
+  "author": "Michael Pascale",
+  "license": "MIT"
+}
